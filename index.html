@@ -1,0 +1,1342 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Emilly · E&E Fotografia | Porto Alegre</title>
+  <meta name="description"
+    content="E&E Fotografia — Emilly, fotógrafa em Porto Alegre. Retratos, casamentos, gestante, eventos e chá de revelação. Um portfólio que cresce a cada ensaio, feito com luz e sensibilidade." />
+
+  <!-- ====== CONFIGURAÇÃO: troque os dados abaixo pelos seus ====== -->
+  <script>
+    const SITE = {
+      nome: "Emilly",
+      whatsapp: "555195642254",      // <-- seu número (55 + DDD + número), sem espaços
+      instagram: "fotografia.ee",     // <-- seu @ do Instagram
+      instagramUrl: "https://www.instagram.com/fotografia.ee",
+      email: "contato@eefotografia.com.br",
+      cidade: "Porto Alegre · RS"
+    };
+  </script>
+
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500&family=Inter:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #08070b;
+      --bg2: #0f0d14;
+      --text: #f6f3ee;
+      --muted: rgba(246, 243, 238, .6);
+      --muted2: rgba(246, 243, 238, .42);
+      --line: rgba(255, 255, 255, .10);
+      --rose: #e7a596;
+      --gold: #e8c389;
+      --violet: #b794d8;
+      --teal: #8fd4c9;
+      --glass: rgba(255, 255, 255, .055);
+      --glass-2: rgba(255, 255, 255, .09);
+    }
+
+    * {
+      box-sizing: border-box
+    }
+
+    html {
+      scroll-behavior: smooth
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Inter", system-ui, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+      line-height: 1.6
+    }
+
+    ::selection {
+      background: var(--rose);
+      color: #1a0f0d
+    }
+
+    .font-display {
+      font-family: "Fraunces", serif;
+      font-optical-sizing: auto
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none
+    }
+
+    /* Aurora */
+    .aurora {
+      position: fixed;
+      inset: 0;
+      z-index: -2;
+      overflow: hidden;
+      background: radial-gradient(120% 120% at 80% -10%, #14101a 0%, var(--bg) 55%)
+    }
+
+    .blob {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(70px);
+      opacity: .5;
+      mix-blend-mode: screen;
+      will-change: transform
+    }
+
+    .blob.r {
+      width: 46vw;
+      height: 46vw;
+      left: -8vw;
+      top: -6vw;
+      background: radial-gradient(circle, #e7a596, transparent 65%)
+    }
+
+    .blob.g {
+      width: 40vw;
+      height: 40vw;
+      right: -6vw;
+      top: 8vh;
+      background: radial-gradient(circle, #e8c389, transparent 65%)
+    }
+
+    .blob.v {
+      width: 42vw;
+      height: 42vw;
+      left: 30vw;
+      bottom: -12vw;
+      background: radial-gradient(circle, #b794d8, transparent 65%)
+    }
+
+    .blob.t {
+      width: 34vw;
+      height: 34vw;
+      right: 18vw;
+      bottom: 6vh;
+      background: radial-gradient(circle, #8fd4c9, transparent 65%)
+    }
+
+    @keyframes float1 {
+
+      0%,
+      100% {
+        transform: translate(0, 0) scale(1)
+      }
+
+      50% {
+        transform: translate(4vw, 5vh) scale(1.12)
+      }
+    }
+
+    @keyframes float2 {
+
+      0%,
+      100% {
+        transform: translate(0, 0) scale(1)
+      }
+
+      50% {
+        transform: translate(-4vw, -4vh) scale(1.08)
+      }
+    }
+
+    .blob.r {
+      animation: float1 18s ease-in-out infinite
+    }
+
+    .blob.g {
+      animation: float2 22s ease-in-out infinite
+    }
+
+    .blob.v {
+      animation: float1 26s ease-in-out infinite reverse
+    }
+
+    .blob.t {
+      animation: float2 20s ease-in-out infinite
+    }
+
+    .grain {
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      pointer-events: none;
+      opacity: .045;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")
+    }
+
+    .glass {
+      background: var(--glass);
+      backdrop-filter: blur(18px) saturate(160%);
+      -webkit-backdrop-filter: blur(18px) saturate(160%);
+      border: 1px solid var(--line);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, .14), 0 24px 60px -28px rgba(0, 0, 0, .7)
+    }
+
+    .glass-2 {
+      background: var(--glass-2);
+      backdrop-filter: blur(22px) saturate(170%);
+      -webkit-backdrop-filter: blur(22px) saturate(170%);
+      border: 1px solid rgba(255, 255, 255, .14);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, .18), 0 30px 70px -30px rgba(0, 0, 0, .75)
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: .6rem;
+      padding: .95rem 1.7rem;
+      border-radius: 999px;
+      font-weight: 500;
+      font-size: .95rem;
+      transition: .35s cubic-bezier(.2, .7, .2, 1);
+      cursor: pointer;
+      border: 1px solid transparent;
+      white-space: nowrap
+    }
+
+    .btn-primary {
+      background: linear-gradient(120deg, var(--gold), var(--rose));
+      color: #241009;
+      box-shadow: 0 14px 40px -12px rgba(231, 165, 150, .65)
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 22px 55px -14px rgba(231, 165, 150, .85)
+    }
+
+    .btn-ghost {
+      background: rgba(255, 255, 255, .06);
+      border-color: var(--line);
+      color: var(--text);
+      backdrop-filter: blur(12px)
+    }
+
+    .btn-ghost:hover {
+      background: rgba(255, 255, 255, .13);
+      transform: translateY(-3px)
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(34px);
+      transition: opacity .9s cubic-bezier(.2, .7, .2, 1), transform .9s cubic-bezier(.2, .7, .2, 1)
+    }
+
+    .reveal.in-view {
+      opacity: 1;
+      transform: none
+    }
+
+    /* Navbar */
+    .nav-wrap {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 60;
+      transition: .4s;
+      padding: 1.1rem 0
+    }
+
+    .nav-wrap.scrolled {
+      padding: .55rem 0
+    }
+
+    .nav-pill {
+      transition: .4s;
+      border-radius: 999px
+    }
+
+    .nav-wrap.scrolled .nav-pill {
+      background: rgba(12, 10, 16, .6);
+      backdrop-filter: blur(20px) saturate(160%);
+      -webkit-backdrop-filter: blur(20px) saturate(160%);
+      border: 1px solid var(--line);
+      box-shadow: 0 16px 50px -24px rgba(0, 0, 0, .8)
+    }
+
+    .nav-link {
+      position: relative;
+      color: var(--muted);
+      font-size: .9rem;
+      transition: .3s;
+      padding: .2rem 0
+    }
+
+    .nav-link:hover {
+      color: var(--text)
+    }
+
+    .nav-link::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -3px;
+      width: 0;
+      height: 1.5px;
+      background: linear-gradient(90deg, var(--gold), var(--rose));
+      transition: .35s
+    }
+
+    .nav-link:hover::after {
+      width: 100%
+    }
+
+    /* Hero */
+    .hero-img {
+      position: absolute;
+      inset: 0;
+      background-size: cover;
+      background-position: center;
+      transform: scale(1.08);
+      animation: kenburns 18s ease-in-out infinite alternate;
+      filter: saturate(1.05) contrast(1.02)
+    }
+
+    @keyframes kenburns {
+      from {
+        transform: scale(1.08) translate(0, 0)
+      }
+
+      to {
+        transform: scale(1.18) translate(-2%, -2%)
+      }
+    }
+
+    .hero-spot {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      pointer-events: none;
+      mix-blend-mode: soft-light;
+      transition: background .2s ease
+    }
+
+    .hero-vignette {
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(90deg, rgba(8, 7, 11, .92) 0%, rgba(8, 7, 11, .62) 40%, rgba(8, 7, 11, .2) 72%, rgba(8, 7, 11, .55) 100%),
+        linear-gradient(0deg, rgba(8, 7, 11, .95) 2%, transparent 42%)
+    }
+
+    .eyebrow {
+      letter-spacing: .32em;
+      font-size: .72rem;
+      text-transform: uppercase;
+      color: var(--gold);
+      font-weight: 500
+    }
+
+    .hero-title {
+      font-size: clamp(3rem, 9vw, 7.2rem);
+      line-height: .96;
+      letter-spacing: -.02em;
+      font-weight: 400
+    }
+
+    .grad-text {
+      background: linear-gradient(120deg, #f6f3ee 10%, var(--gold) 50%, var(--rose) 95%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent
+    }
+
+    /* Brand lockup (E&E Fotografia) — serifa elegante + "e" comercial colorido */
+    .brand {
+      display: inline-flex;
+      align-items: baseline;
+      gap: .5rem;
+      line-height: 1;
+      text-decoration: none
+    }
+
+    .brand-mark {
+      font-family: "Fraunces", serif;
+      font-weight: 500;
+      letter-spacing: -.01em
+    }
+
+    .brand .amp {
+      font-style: italic;
+      font-weight: 600;
+      margin: 0 .03em;
+      background: linear-gradient(120deg, var(--gold), var(--rose));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent
+    }
+
+    .brand-word {
+      font-family: "Inter", sans-serif;
+      text-transform: uppercase;
+      letter-spacing: .22em;
+      font-size: .58em;
+      font-weight: 500;
+      color: var(--muted)
+    }
+
+    /* ============ MOSAIC GALLERY (Pinterest / Instagram style) ============ */
+    .mosaic {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      grid-auto-rows: clamp(150px, 15vw, 205px);
+      grid-auto-flow: dense;
+      gap: .85rem;
+      /* borda inferior "contínua": fade suave esconde o corte irregular do mosaico na transição */
+      -webkit-mask-image: linear-gradient(180deg, #000 0, #000 calc(100% - 6rem), transparent 100%);
+      mask-image: linear-gradient(180deg, #000 0, #000 calc(100% - 6rem), transparent 100%)
+    }
+
+    @media(max-width:1023px) {
+      .mosaic {
+        grid-template-columns: repeat(3, 1fr);
+        grid-auto-rows: clamp(140px, 20vw, 188px)
+      }
+    }
+
+    @media(max-width:680px) {
+      .mosaic {
+        grid-template-columns: repeat(2, 1fr);
+        grid-auto-rows: clamp(132px, 32vw, 170px);
+        gap: .6rem
+      }
+    }
+
+    .shot {
+      position: relative;
+      overflow: hidden;
+      border-radius: 1rem;
+      border: 1px solid var(--line);
+      cursor: pointer;
+      background: #11101a;
+      transition: transform .5s cubic-bezier(.2, .7, .2, 1), opacity .4s, box-shadow .4s
+    }
+
+    .shot img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform .9s cubic-bezier(.2, .7, .2, 1), filter .5s
+    }
+
+    .shot:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 30px 60px -24px rgba(0, 0, 0, .85)
+    }
+
+    .shot:hover img {
+      transform: scale(1.07);
+      filter: brightness(1.04)
+    }
+
+    .shot .ov {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 1rem;
+      background: linear-gradient(0deg, rgba(8, 7, 11, .86) 0%, transparent 58%);
+      opacity: 0;
+      transition: .4s
+    }
+
+    .shot:hover .ov {
+      opacity: 1
+    }
+
+    .shot .plus {
+      position: absolute;
+      top: .8rem;
+      right: .8rem;
+      width: 2.1rem;
+      height: 2.1rem;
+      border-radius: 999px;
+      display: grid;
+      place-items: center;
+      background: rgba(255, 255, 255, .14);
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(255, 255, 255, .25);
+      transform: scale(.7);
+      opacity: 0;
+      transition: .4s
+    }
+
+    .shot:hover .plus {
+      transform: scale(1);
+      opacity: 1
+    }
+
+    /* tile sizes */
+    .s-n {
+      grid-column: span 1;
+      grid-row: span 1
+    }
+
+    .s-t {
+      grid-column: span 1;
+      grid-row: span 2
+    }
+
+    .s-w {
+      grid-column: span 2;
+      grid-row: span 1
+    }
+
+    .s-b {
+      grid-column: span 2;
+      grid-row: span 2
+    }
+
+    .filter-pill {
+      padding: .6rem 1.3rem;
+      border-radius: 999px;
+      font-size: .85rem;
+      border: 1px solid var(--line);
+      color: var(--muted);
+      background: rgba(255, 255, 255, .04);
+      transition: .35s;
+      cursor: pointer
+    }
+
+    .filter-pill:hover {
+      color: var(--text);
+      border-color: rgba(255, 255, 255, .25)
+    }
+
+    .filter-pill.active {
+      background: linear-gradient(120deg, var(--gold), var(--rose));
+      color: #241009;
+      border-color: transparent;
+      font-weight: 500
+    }
+
+    /* Service cards */
+    .svc {
+      transition: .45s cubic-bezier(.2, .7, .2, 1)
+    }
+
+    .svc:hover {
+      transform: translateY(-8px);
+      background: var(--glass-2)
+    }
+
+    .svc-ico {
+      width: 3.2rem;
+      height: 3.2rem;
+      border-radius: .9rem;
+      display: grid;
+      place-items: center;
+      color: var(--gold);
+      background: linear-gradient(135deg, rgba(232, 195, 137, .2), rgba(231, 165, 150, .2));
+      border: 1px solid var(--line)
+    }
+
+    .svc-ico svg {
+      width: 1.5rem;
+      height: 1.5rem
+    }
+
+    /* Lightbox */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 120;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      background: rgba(6, 5, 9, .92);
+      backdrop-filter: blur(16px);
+      padding: 1.2rem
+    }
+
+    .lightbox.open {
+      display: flex;
+      animation: fadein .35s ease
+    }
+
+    @keyframes fadein {
+      from {
+        opacity: 0
+      }
+
+      to {
+        opacity: 1
+      }
+    }
+
+    .lb-img {
+      max-width: 92vw;
+      max-height: 84vh;
+      border-radius: .8rem;
+      box-shadow: 0 40px 90px -30px #000;
+      border: 1px solid var(--line);
+      animation: zoom .4s cubic-bezier(.2, .7, .2, 1)
+    }
+
+    @keyframes zoom {
+      from {
+        transform: scale(.94);
+        opacity: 0
+      }
+
+      to {
+        transform: scale(1);
+        opacity: 1
+      }
+    }
+
+    .lb-btn {
+      position: fixed;
+      width: 3rem;
+      height: 3rem;
+      border-radius: 999px;
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+      background: rgba(255, 255, 255, .08);
+      border: 1px solid var(--line);
+      color: var(--text);
+      transition: .3s;
+      backdrop-filter: blur(10px)
+    }
+
+    .lb-btn:hover {
+      background: rgba(255, 255, 255, .18)
+    }
+
+    .field {
+      width: 100%;
+      background: rgba(255, 255, 255, .04);
+      border: 1px solid var(--line);
+      border-radius: .8rem;
+      padding: .85rem 1rem;
+      color: var(--text);
+      font-family: inherit;
+      font-size: .92rem;
+      transition: .3s
+    }
+
+    .field:focus {
+      outline: none;
+      border-color: var(--rose);
+      background: rgba(255, 255, 255, .07);
+      box-shadow: 0 0 0 4px rgba(231, 165, 150, .12)
+    }
+
+    .field::placeholder {
+      color: var(--muted2)
+    }
+
+    option {
+      background: #15121b
+    }
+
+    .top-btn {
+      position: fixed;
+      right: 1.3rem;
+      bottom: 1.3rem;
+      z-index: 80;
+      width: 3rem;
+      height: 3rem;
+      border-radius: 999px;
+      display: grid;
+      place-items: center;
+      background: linear-gradient(120deg, var(--gold), var(--rose));
+      color: #241009;
+      opacity: 0;
+      pointer-events: none;
+      transition: .4s;
+      box-shadow: 0 14px 36px -12px rgba(231, 165, 150, .6)
+    }
+
+    .top-btn.show {
+      opacity: 1;
+      pointer-events: auto
+    }
+
+    .deco-ring {
+      position: absolute;
+      border-radius: 50%;
+      border: 1px solid var(--line);
+      pointer-events: none
+    }
+
+    .ico-inline {
+      width: 1.15rem;
+      height: 1.15rem;
+      color: var(--gold)
+    }
+
+    ::-webkit-scrollbar {
+      width: 10px
+    }
+
+    ::-webkit-scrollbar-track {
+      background: #0b0a0f
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background: linear-gradient(var(--gold), var(--rose));
+      border-radius: 10px;
+      border: 2px solid #0b0a0f
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      * {
+        animation: none !important;
+        transition: none !important
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="aurora">
+    <span class="blob r"></span><span class="blob g"></span>
+    <span class="blob v"></span><span class="blob t"></span>
+  </div>
+  <div class="grain"></div>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <header class="nav-wrap" id="nav">
+    <div class="max-w-7xl mx-auto px-5">
+      <nav class="nav-pill flex items-center justify-between px-4 sm:px-6 py-3">
+        <a href="#inicio" class="brand text-xl">
+          <span class="brand-mark">E<i class="amp">&amp;</i>E</span>
+          <span class="brand-word">Fotografia</span>
+        </a>
+        <div class="hidden lg:flex items-center gap-9">
+          <a href="#inicio" class="nav-link">Início</a>
+          <a href="#portfolio" class="nav-link">Portfólio</a>
+          <a href="#sobre" class="nav-link">Sobre</a>
+          <a href="#servicos" class="nav-link">Serviços</a>
+          <a href="#contato" class="btn btn-primary !py-2.5 !px-5 text-sm">Agendar</a>
+        </div>
+        <button id="burger" class="lg:hidden w-10 h-10 grid place-items-center rounded-full glass" aria-label="Menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+            <line x1="3" y1="7" x2="21" y2="7" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="17" x2="21" y2="17" />
+          </svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Mobile menu -->
+  <div id="mobileMenu" class="fixed inset-0 z-[70] hidden">
+    <div class="absolute inset-0 bg-black/70 backdrop-blur-md" data-close></div>
+    <div
+      class="absolute right-0 top-0 h-full w-[78%] max-w-xs glass-2 p-7 flex flex-col gap-2 translate-x-full transition-transform duration-500"
+      id="mobilePanel">
+      <button class="self-end w-10 h-10 grid place-items-center rounded-full glass mb-4" data-close aria-label="Fechar">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+          <line x1="6" y1="6" x2="18" y2="18" />
+          <line x1="18" y1="6" x2="6" y2="18" />
+        </svg>
+      </button>
+      <a href="#inicio" class="py-3 border-b border-white/10 nav-link" data-close>Início</a>
+      <a href="#portfolio" class="py-3 border-b border-white/10 nav-link" data-close>Portfólio</a>
+      <a href="#sobre" class="py-3 border-b border-white/10 nav-link" data-close>Sobre</a>
+      <a href="#servicos" class="py-3 border-b border-white/10 nav-link" data-close>Serviços</a>
+      <a href="#contato" class="btn btn-primary mt-5 justify-center" data-close>Agendar ensaio</a>
+    </div>
+  </div>
+
+  <!-- ===================== HERO ===================== -->
+  <section id="inicio" class="relative min-h-[100svh] flex items-center overflow-hidden">
+    <div class="hero-img"
+      style="background-image:url('https://images.pexels.com/photos/14681672/pexels-photo-14681672.jpeg?auto=compress&cs=tinysrgb&w=1600')">
+    </div>
+    <div class="hero-vignette"></div>
+    <div class="hero-spot" id="heroSpot"></div>
+
+    <div class="relative z-10 max-w-7xl mx-auto px-5 w-full pt-28 pb-24">
+      <div class="max-w-3xl">
+        <div class="reveal flex items-center gap-3 mb-6">
+          <span class="w-10 h-px bg-[var(--gold)]"></span>
+          <span class="eyebrow">Fotografia · Porto Alegre / RS</span>
+        </div>
+        <h1 class="reveal font-display hero-title" style="transition-delay:.08s">
+          Histórias<br>
+          <span class="grad-text font-display italic">eternizadas</span><br>
+          em luz.
+        </h1>
+        <p class="reveal mt-7 text-lg sm:text-xl text-white/70 max-w-xl" style="transition-delay:.16s">
+          Sou a Emilly — fotógrafa em Porto Alegre com um olhar atento à luz natural.
+          Capturo retratos, casamentos e gestantes com sensibilidade e acolhimento.
+        </p>
+        <div class="reveal mt-9 flex flex-wrap items-center gap-4" style="transition-delay:.24s">
+          <a href="#portfolio" class="btn btn-primary">
+            Ver portfólio
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M13 6l6 6-6 6" />
+            </svg>
+          </a>
+          <a href="#contato" class="btn btn-ghost">Falar no WhatsApp</a>
+        </div>
+        <div class="reveal mt-10 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-white/60"
+          style="transition-delay:.32s">
+          <div class="flex items-center gap-2">
+            <svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+              <path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z" />
+              <circle cx="12" cy="10" r="2.5" />
+            </svg>
+            <span>Fotografia em Porto Alegre · RS</span>
+          </div>
+          <span class="w-px h-4 bg-white/15 hidden sm:block"></span>
+          <div class="flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+            Disponível para novos ensaios
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- floating glass badge -->
+    <div class="hidden md:block absolute right-8 bottom-24 z-10 reveal" style="transition-delay:.4s">
+      <div class="glass-2 rounded-2xl p-4 w-56">
+        <div class="flex items-center gap-3">
+          <div class="w-11 h-11 rounded-full bg-cover bg-center border border-white/20"
+            style="background-image:url('https://images.pexels.com/photos/18529574/pexels-photo-18529574.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=200&w=200')">
+          </div>
+          <div>
+            <p class="text-sm font-medium">Ensaios autorais</p>
+            <p class="text-xs text-white/55">Estúdio & externo</p>
+          </div>
+        </div>
+        <div class="mt-3 pt-3 border-t border-white/10 flex items-center justify-between text-xs text-white/60">
+          <span>Porto Alegre · RS</span>
+          <span class="flex items-center gap-1"><svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="1.6">
+              <circle cx="12" cy="13" r="3" />
+              <path d="M3 8h3l2-3h8l2 3h3v11H3z" />
+            </svg> Reserva</span>
+        </div>
+      </div>
+    </div>
+
+    <a href="#portfolio"
+      class="absolute left-1/2 -translate-x-1/2 bottom-6 z-10 flex flex-col items-center gap-2 text-white/50 text-xs">
+      <span>ver o portfólio</span>
+      <span class="w-5 h-9 rounded-full border border-white/25 flex justify-center pt-1.5">
+        <span class="w-1 h-2 rounded-full bg-white/70 animate-bounce"></span>
+      </span>
+    </a>
+  </section>
+
+  <!-- ===================== PORTFÓLIO (mosaico) ===================== -->
+  <section id="portfolio" class="max-w-7xl mx-auto px-5 py-20 sm:py-28">
+    <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-12">
+      <div class="max-w-2xl">
+        <p class="eyebrow reveal">Portfólio</p>
+        <h2 class="reveal font-display text-4xl sm:text-6xl mt-3 leading-[1.05]">Cada clique, uma <span
+            class="grad-text italic">história</span></h2>
+        <p class="reveal text-white/60 mt-4" style="transition-delay:.1s">Uma seleção do meu trabalho — um portfólio que
+          cresce a cada novo ensaio. Toque em qualquer foto para ampliar.</p>
+      </div>
+      <div class="reveal flex items-center gap-3 text-sm text-white/50" style="transition-delay:.16s">
+        <svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+          <rect x="3" y="5" width="18" height="14" rx="2" />
+          <circle cx="9" cy="10" r="1.5" />
+          <path d="M21 16l-5-5L5 19" />
+        </svg>
+        Conteúdo atualizado frequentemente
+      </div>
+    </div>
+
+    <div class="reveal flex flex-wrap gap-3 mb-10" id="filters">
+      <button class="filter-pill active" data-filter="all">Todos</button>
+      <button class="filter-pill" data-filter="retratos">Retratos</button>
+      <button class="filter-pill" data-filter="casamentos">Casamentos</button>
+      <button class="filter-pill" data-filter="familia">Gestante & Família</button>
+      <button class="filter-pill" data-filter="revelacao">Chá de Revelação</button>
+      <button class="filter-pill" data-filter="eventos">Eventos</button>
+    </div>
+
+    <div class="mosaic" id="gallery"></div>
+
+    <div class="text-center mt-12 reveal">
+      <p class="text-white/55 mb-4">Gostou do que viu? Vamos criar algo único juntos.</p>
+      <a href="#contato" class="btn btn-primary">Quero um ensaio assim</a>
+    </div>
+  </section>
+
+  <!-- ===================== SOBRE ===================== -->
+  <section id="sobre" class="max-w-7xl mx-auto px-5 py-16 sm:py-24">
+    <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+      <div class="relative reveal">
+        <div class="deco-ring" style="width:108%;height:108%;left:-4%;top:-4%"></div>
+        <div class="relative rounded-[1.6rem] overflow-hidden border border-white/10 aspect-[4/5]">
+          <img
+            src="https://images.pexels.com/photos/16459046/pexels-photo-16459046.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1100&w=850"
+            alt="Emilly, fotógrafa" class="w-full h-full object-cover">
+        </div>
+        <div class="absolute -bottom-6 -right-2 sm:right-6 glass-2 rounded-2xl px-5 py-4 max-w-[15rem]">
+          <p class="font-display italic text-2xl grad-text">Emilly</p>
+          <p class="text-white/60 text-sm">E&amp;E Fotografia · Porto Alegre</p>
+        </div>
+      </div>
+
+      <div>
+        <p class="eyebrow reveal">Sobre mim</p>
+        <h2 class="reveal font-display text-4xl sm:text-5xl mt-3 leading-tight">Prazer, sou a <span
+            class="grad-text italic">Emilly</span></h2>
+        <div class="reveal mt-5 space-y-4 text-white/70" style="transition-delay:.1s">
+          <p>Encontrei na fotografia a forma de eternizar aquilo que as palavras nem sempre alcançam — um olhar, um
+            gesto, aquele segundo em que alguém se esquece da câmera e simplesmente <em
+              class="text-white/90 font-display italic">existe</em>.</p>
+          <p>Estou no início da minha jornada profissional, com um portfólio que cresce a cada novo ensaio. É exatamente
+            por isso que cada clique importa tanto para mim: dou atenção total a cada detalhe, da luz à direção, para
+            entregar imagens atemporais e verdadeiras.</p>
+          <p>Trabalho com ensaios femininos, casamentos, gestantes, eventos e chá de revelação, sempre buscando uma luz
+            natural, calorosa e cinematográfica.</p>
+        </div>
+
+        <div class="reveal mt-7 grid sm:grid-cols-2 gap-3" style="transition-delay:.18s">
+          <div class="glass rounded-xl p-4 flex items-center gap-3">
+            <svg class="ico-inline shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+              <circle cx="12" cy="12" r="4" />
+              <path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.4 1.4M17.6 17.6L19 19M19 5l-1.4 1.4M6.4 17.6L5 19" />
+            </svg>
+            <div>
+              <p class="text-sm font-medium">Luz natural & estúdio</p>
+              <p class="text-xs text-white/50">Direção de poses acolhedora</p>
+            </div>
+          </div>
+          <div class="glass rounded-xl p-4 flex items-center gap-3">
+            <svg class="ico-inline shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+              <rect x="3" y="5" width="18" height="14" rx="2" />
+              <circle cx="9" cy="10" r="1.5" />
+              <path d="M21 16l-5-5L5 19" />
+            </svg>
+            <div>
+              <p class="text-sm font-medium">Galeria online + PDF</p>
+              <p class="text-xs text-white/50">Todas as fotos tratadas</p>
+            </div>
+          </div>
+          <div class="glass rounded-xl p-4 flex items-center gap-3">
+            <svg class="ico-inline shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+              <path d="M13 2L4 14h7l-1 8 9-12h-7z" />
+            </svg>
+            <div>
+              <p class="text-sm font-medium">Prévia em 72h</p>
+              <p class="text-xs text-white/50">Entrega em até 20 dias</p>
+            </div>
+          </div>
+          <div class="glass rounded-xl p-4 flex items-center gap-3">
+            <svg class="ico-inline shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+              <path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z" />
+              <circle cx="12" cy="10" r="2.5" />
+            </svg>
+            <div>
+              <p class="text-sm font-medium">Porto Alegre</p>
+              <p class="text-xs text-white/50">Atende a cidade e região</p>
+            </div>
+          </div>
+        </div>
+
+        <a href="#contato" class="reveal btn btn-ghost mt-8" style="transition-delay:.26s">Vamos conversar</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SERVIÇOS ===================== -->
+  <section id="servicos" class="max-w-7xl mx-auto px-5 py-16 sm:py-24">
+    <div class="text-center max-w-2xl mx-auto mb-14">
+      <p class="eyebrow reveal">Serviços</p>
+      <h2 class="reveal font-display text-4xl sm:text-6xl mt-3 leading-tight">O que eu <span
+          class="grad-text italic">fotografo</span></h2>
+      <p class="reveal text-white/60 mt-4" style="transition-delay:.1s">Valores de referência — cada projeto é único e
+        montamos um combinado sob medida.</p>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+      <article class="glass svc rounded-2xl p-6 reveal flex flex-col">
+        <div class="svc-ico mb-5"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <circle cx="12" cy="8" r="4" />
+            <path d="M5 21c0-4 3-7 7-7s7 3 7 7" />
+          </svg></div>
+        <h3 class="font-display text-2xl">Ensaios Femininos</h3>
+        <p class="text-white/55 text-sm mt-2 flex-1">Retratos autorais, feminilidade, autoestima e stylings que celebram
+          você.</p>
+        <div class="mt-5"><span class="text-white/40 text-xs">a partir de</span>
+          <p class="font-display text-2xl grad-text">R$ 450</p>
+        </div>
+        <a href="#contato" class="btn btn-ghost mt-5 justify-center text-sm">Reservar</a>
+      </article>
+
+      <article class="glass svc rounded-2xl p-6 reveal flex flex-col" style="transition-delay:.08s">
+        <div class="svc-ico mb-5"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <circle cx="9" cy="13" r="5" />
+            <circle cx="15" cy="13" r="5" />
+          </svg></div>
+        <h3 class="font-display text-2xl">Casamentos</h3>
+        <p class="text-white/55 text-sm mt-2 flex-1">Cobertura do grande dia, com prévia rápida e álbum em luxo.</p>
+        <div class="mt-5"><span class="text-white/40 text-xs">sob consulta</span>
+          <p class="font-display text-2xl grad-text">Personalizado</p>
+        </div>
+        <a href="#contato" class="btn btn-ghost mt-5 justify-center text-sm">Reservar</a>
+      </article>
+
+      <article class="glass svc rounded-2xl p-6 reveal flex flex-col" style="transition-delay:.16s">
+        <div class="svc-ico mb-5"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path
+              d="M12 21s-7-4.5-9.5-9C1 9 2.5 5.5 6 5.5c2 0 3 1 6 4 3-3 4-4 6-4 3.5 0 5 3.5 3.5 6.5C19 16.5 12 21 12 21z" />
+          </svg></div>
+        <h3 class="font-display text-2xl">Gestante & Família</h3>
+        <p class="text-white/55 text-sm mt-2 flex-1">A doçura da espera e os laços que importam, eternizados com
+          carinho.</p>
+        <div class="mt-5"><span class="text-white/40 text-xs">a partir de</span>
+          <p class="font-display text-2xl grad-text">R$ 600</p>
+        </div>
+        <a href="#contato" class="btn btn-ghost mt-5 justify-center text-sm">Reservar</a>
+      </article>
+
+      <article class="glass svc rounded-2xl p-6 reveal flex flex-col" style="transition-delay:.24s">
+        <div class="svc-ico mb-5"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M12 3a6 6 0 0 1 6 6c0 4-3 8-6 8s-6-4-6-8a6 6 0 0 1 6-6z" />
+            <path d="M12 17v4" />
+          </svg></div>
+        <h3 class="font-display text-2xl">Eventos & Revelação</h3>
+        <p class="text-white/55 text-sm mt-2 flex-1">Aniversários, batizados, chá de revelação e comemorações — cada
+          emoção registrada.</p>
+        <div class="mt-5"><span class="text-white/40 text-xs">a partir de</span>
+          <p class="font-display text-2xl grad-text">R$ 700</p>
+        </div>
+        <a href="#contato" class="btn btn-ghost mt-5 justify-center text-sm">Reservar</a>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===================== PROCESSO ===================== -->
+  <section class="max-w-7xl mx-auto px-5 py-16 sm:py-24">
+    <div class="text-center max-w-2xl mx-auto mb-14">
+      <p class="eyebrow reveal">Como funciona</p>
+      <h2 class="reveal font-display text-4xl sm:text-6xl mt-3 leading-tight">Simples do início <span
+          class="grad-text italic">ao fim</span></h2>
+    </div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+      <div class="reveal glass rounded-2xl p-6">
+        <div class="font-display text-5xl text-white/15">01</div>
+        <h3 class="font-display text-xl mt-2">Conversa inicial</h3>
+        <p class="text-white/55 text-sm mt-2">Bate-papo pelo WhatsApp para entender sua ideia e seu estilo.</p>
+      </div>
+      <div class="reveal glass rounded-2xl p-6" style="transition-delay:.08s">
+        <div class="font-display text-5xl text-white/15">02</div>
+        <h3 class="font-display text-xl mt-2">Planejamento</h3>
+        <p class="text-white/55 text-sm mt-2">Definimos local, looks, horário e o mood do seu ensaio.</p>
+      </div>
+      <div class="reveal glass rounded-2xl p-6" style="transition-delay:.16s">
+        <div class="font-display text-5xl text-white/15">03</div>
+        <h3 class="font-display text-xl mt-2">O grande dia</h3>
+        <p class="text-white/55 text-sm mt-2">Direção leve e divertida para você relaxar e brilhar.</p>
+      </div>
+      <div class="reveal glass rounded-2xl p-6" style="transition-delay:.24s">
+        <div class="font-display text-5xl text-white/15">04</div>
+        <h3 class="font-display text-xl mt-2">Entrega</h3>
+        <p class="text-white/55 text-sm mt-2">Galeria online + prévia em 72h e tudo pronto em até 20 dias.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTATO ===================== -->
+  <section id="contato" class="max-w-7xl mx-auto px-5 py-16 sm:py-24">
+    <div class="glass-2 rounded-[2rem] p-8 sm:p-14 text-center relative overflow-hidden">
+      <div class="deco-ring" style="width:560px;height:560px;left:-200px;top:-200px;opacity:.55"></div>
+      <div class="deco-ring" style="width:440px;height:440px;right:-170px;bottom:-170px;opacity:.4"></div>
+
+      <p class="eyebrow reveal">Vamos conversar</p>
+      <h2 class="reveal font-display text-4xl sm:text-6xl mt-4 leading-[1.05]">Conte sua ideia<br><span
+          class="grad-text italic">eu cuido do resto</span></h2>
+      <p class="reveal text-white/65 mt-5 max-w-xl mx-auto" style="transition-delay:.1s">Bora eternizar a sua história?
+        Me chama no WhatsApp pra batermos um papo ou me segue no Instagram pra acompanhar os bastidores.</p>
+
+      <div class="reveal mt-9 flex flex-wrap items-center justify-center gap-4" style="transition-delay:.16s">
+        <a href target="_blank" id="waLink" class="btn btn-primary">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+            <path d="M21 11.5a8.5 8.5 0 0 1-12.5 7.5L3 21l2-5A8.5 8.5 0 1 1 21 11.5z" />
+          </svg>
+          Falar no WhatsApp
+        </a>
+        <a href="https://instagram.com/" target="_blank" id="igLink" class="btn btn-ghost">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+            <rect x="3" y="3" width="18" height="18" rx="5" />
+            <circle cx="12" cy="12" r="4" />
+            <circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none" />
+          </svg>
+          Ver no Instagram
+        </a>
+      </div>
+
+      <div class="reveal mt-10 flex flex-wrap items-center justify-center gap-x-7 gap-y-3 text-sm text-white/55"
+        style="transition-delay:.22s">
+        <span class="flex items-center gap-2">
+          <svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+            <path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z" />
+            <circle cx="12" cy="10" r="2.5" />
+          </svg>
+          Porto Alegre · RS
+        </span>
+        <span class="flex items-center gap-2">
+          <svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+            <circle cx="12" cy="12" r="9" />
+            <path d="M12 7v5l3 2" />
+          </svg>
+          Resposta em até 24h
+        </span>
+        <span class="flex items-center gap-2">
+          <svg class="ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+            <rect x="3" y="5" width="18" height="14" rx="2" />
+            <path d="m3 7 9 6 9-6" />
+          </svg>
+          <span id="contactEmail">contato@eefotografia.com.br</span>
+        </span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="border-t border-white/10 mt-10">
+    <div class="max-w-7xl mx-auto px-5 py-14 grid md:grid-cols-3 gap-10">
+      <div>
+        <span class="brand text-2xl"><span class="brand-mark">E<i class="amp">&amp;</i>E</span><span
+            class="brand-word">Fotografia</span></span>
+        <p class="text-white/55 text-sm mt-3 max-w-xs">Fotografia que eterniza histórias com luz, sensibilidade e
+          elegância.</p>
+      </div>
+      <div>
+        <p class="text-sm font-medium mb-3">Navegação</p>
+        <div class="flex flex-col gap-2 text-sm text-white/55">
+          <a href="#portfolio" class="hover:text-white">Portfólio</a>
+          <a href="#sobre" class="hover:text-white">Sobre</a>
+          <a href="#servicos" class="hover:text-white">Serviços</a>
+          <a href="#contato" class="hover:text-white">Contato</a>
+        </div>
+      </div>
+      <div>
+        <p class="text-sm font-medium mb-3">Vamos conversar</p>
+        <div class="flex flex-col gap-2 text-sm text-white/55">
+          <a id="igFooter" href="https://instagram.com/" target="_blank" class="hover:text-white">Instagram</a>
+          <a id="waFooter" href target="_blank" class="hover:text-white">WhatsApp</a>
+          <p id="emailFooter">contato@eefotografia.com.br</p>
+        </div>
+      </div>
+    </div>
+    <div class="border-t border-white/10 py-6 text-center text-xs text-white/40">
+      <div>© <span id="year"></span> E&amp;E Fotografia · Porto Alegre, RS · Feito com carinho e muita luz</div>
+      <div class="mt-2 flex items-center justify-center gap-1.5 text-white/35">
+        <span>made by</span>
+        <a href="https://louzlabs.com.br" target="_blank" rel="noopener"
+          class="text-white/60 hover:text-[var(--gold)] transition font-medium">LouzLabs</a>
+        <svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M7 17 17 7M9 7h8v8" />
+        </svg>
+      </div>
+    </div>
+  </footer>
+
+  <button class="top-btn" id="topBtn" aria-label="Voltar ao topo">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <path d="M12 19V5M6 11l6-6 6 6" />
+    </svg>
+  </button>
+
+  <!-- ===================== LIGHTBOX ===================== -->
+  <div class="lightbox" id="lightbox">
+    <button class="lb-btn" style="left:1.2rem;top:1.2rem" id="lbClose" aria-label="Fechar">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+        <line x1="6" y1="6" x2="18" y2="18" />
+        <line x1="18" y1="6" x2="6" y2="18" />
+      </svg>
+    </button>
+    <button class="lb-btn" style="left:1.2rem;top:50%;transform:translateY(-50%)" id="lbPrev" aria-label="Anterior">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+        <path d="M15 6l-6 6 6 6" />
+      </svg>
+    </button>
+    <button class="lb-btn" style="right:1.2rem;top:50%;transform:translateY(-50%)" id="lbNext" aria-label="Próxima">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+        <path d="M9 6l6 6-6 6" />
+      </svg>
+    </button>
+    <figure class="max-w-3xl w-full text-center">
+      <img class="lb-img mx-auto" id="lbImg" src="" alt="">
+      <figcaption id="lbCaption" class="mt-4 text-white/60 text-sm"></figcaption>
+    </figure>
+  </div>
+
+  <script>
+    /* ============ CONFIG aplicada nos links ============ */
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const waHref = "https://wa.me/" + SITE.whatsapp + "?text=" + encodeURIComponent("Oi Emilly! Vim pelo seu site e gostaria de saber mais sobre os ensaios :)");
+    ['waLink', 'waFooter'].forEach(id => document.getElementById(id).href = waHref);
+    ['igLink', 'igFooter'].forEach(id => document.getElementById(id).href = SITE.instagramUrl || ("https://instagram.com/" + SITE.instagram));
+    document.getElementById('emailFooter').textContent = SITE.email;
+    const _ce = document.getElementById('contactEmail'); if (_ce) _ce.textContent = SITE.email;
+
+    /* ============ Scroll reveal (declarado antes do uso na galeria) ============ */
+    const revealObs = new IntersectionObserver((entries) => {
+      entries.forEach(en => { if (en.isIntersecting) { en.target.classList.add('in-view'); revealObs.unobserve(en.target); } });
+    }, { threshold: .1, rootMargin: '0px 0px -40px 0px' });
+
+    /* ============ Portfólio (mosaico bento + lightbox) ============ */
+    const galleryData = [
+      { cat: "casamentos", title: "Beijo dourado", src: "https://images.pexels.com/photos/36986688/pexels-photo-36986688.jpeg?auto=compress&cs=tinysrgb&w=900" },
+      { cat: "retratos", title: "Sensibilidade", src: "https://images.pexels.com/photos/21966540/pexels-photo-21966540.jpeg?auto=compress&cs=tinysrgb&w=900" },
+      { cat: "familia", title: "A doce espera", src: "https://images.pexels.com/photos/37474237/pexels-photo-37474237.jpeg?auto=compress&cs=tinysrgb&w=900" },
+      { cat: "eventos", title: "20 anos", src: "https://images.pexels.com/photos/36704177/pexels-photo-36704177.jpeg?auto=compress&cs=tinysrgb&w=900" },
+      { cat: "casamentos", title: "Para sempre", src: "https://images.pexels.com/photos/36513942/pexels-photo-36513942.png?auto=compress&cs=tinysrgb&w=900" },
+      { cat: "revelacao", title: "É menina!", src: "https://images.pexels.com/photos/33542460/pexels-photo-33542460.jpeg?auto=compress&cs=tinysrgb&w=900" },
+      { cat: "retratos", title: "Autenticidade", src: "https://images.pexels.com/photos/36720012/pexels-photo-36720012.jpeg?auto=compress&cs=tinysrgb&w=900" },
+      { cat: "familia", title: "Mãe & filha", src: "https://images.pexels.com/photos/33665702/pexels-photo-33665702.jpeg?auto=compress&cs=tinysrgb&w=900" },
+      { cat: "eventos", title: "2 aninhos", src: "https://images.pexels.com/photos/32370565/pexels-photo-32370565.jpeg?auto=compress&cs=tinysrgb&w=900" },
+      { cat: "casamentos", title: "O sim", src: "https://images.pexels.com/photos/9462064/pexels-photo-9462064.jpeg?auto=compress&cs=tinysrgb&w=900" },
+      { cat: "revelacao", title: "Surpresa rosa", src: "https://images.pexels.com/photos/32410092/pexels-photo-32410092.jpeg?auto=compress&cs=tinysrgb&w=900" },
+      { cat: "familia", title: "Laudos", src: "https://images.pexels.com/photos/37474211/pexels-photo-37474211.jpeg?auto=compress&cs=tinysrgb&w=900" },
+      { cat: "casamentos", title: "Eternos", src: "https://images.pexels.com/photos/30307459/pexels-photo-30307459.jpeg?auto=compress&cs=tinysrgb&w=900" },
+      { cat: "eventos", title: "Feliz aniversário", src: "https://images.pexels.com/photos/34008942/pexels-photo-34008942.jpeg?auto=compress&cs=tinysrgb&w=900" },
+      { cat: "retratos", title: "Je ne sais quoi", src: "https://images.pexels.com/photos/20441188/pexels-photo-20441188.jpeg?auto=compress&cs=tinysrgb&w=900" },
+      { cat: "revelacao", title: "Família crescendo", src: "https://images.pexels.com/photos/37240174/pexels-photo-37240174.jpeg?auto=compress&cs=tinysrgb&w=900" },
+      { cat: "familia", title: "Caminho de luz", src: "https://images.pexels.com/photos/37474219/pexels-photo-37474219.jpeg?auto=compress&cs=tinysrgb&w=900" },
+      { cat: "casamentos", title: "Pôr do sol", src: "https://images.pexels.com/photos/36986650/pexels-photo-36986650.jpeg?auto=compress&cs=tinysrgb&w=900" },
+      { cat: "eventos", title: "Mesa de doces", src: "https://images.pexels.com/photos/35237550/pexels-photo-35237550.jpeg?auto=compress&cs=tinysrgb&w=900" },
+      { cat: "familia", title: "Aconchego", src: "https://images.pexels.com/photos/33665732/pexels-photo-33665732.jpeg?auto=compress&cs=tinysrgb&w=900" },
+      { cat: "casamentos", title: "Mãos dadas", src: "https://images.pexels.com/photos/29285937/pexels-photo-29285937.jpeg?auto=compress&cs=tinysrgb&w=900" },
+      { cat: "revelacao", title: "É menino!", src: "https://images.pexels.com/photos/32119349/pexels-photo-32119349.jpeg?auto=compress&cs=tinysrgb&w=900" }
+    ];
+    const catLabel = { retratos: "Retrato", casamentos: "Casamento", familia: "Família", eventos: "Evento", revelacao: "Revelação" };
+    const galleryEl = document.getElementById('gallery');
+    let visible = [], currentFilter = "all";
+
+    /* nº de colunas conforme o breakpoint (espelha o CSS do mosaico) */
+    function getCols() {
+      const w = window.innerWidth;
+      if (w >= 1024) return 4;
+      if (w >= 681) return 3;
+      return 2;
+    }
+    /* monta um padrão de tamanhos que preenche o grid SEM buracos em qualquer nº de colunas:
+       cada "banda" fecha exatamente 2 linhas inteiras (âncora 2x2 + complemento) */
+    function buildSizes(count, cols) {
+      const sizes = []; let i = 0, style = 0;
+      if (cols <= 2) {                       // mobile: bloco grande + fileira de 2
+        const band = 3, full = Math.floor(count / band), rem = count % band;
+        for (let b = 0; b < full; b++) { sizes.push('s-b', 's-n', 's-n'); }
+        for (let r = 0; r < rem; r++) { sizes.push('s-n'); }
+        return sizes;
+      }
+      while (i < count) {
+        const even = style % 2 === 0;
+        const bandTiles = even ? 1 + (cols - 2) * 2 : 1 + (cols - 2);
+        if (i + bandTiles <= count) {
+          sizes.push('s-b'); i++;
+          const fill = even ? (cols - 2) * 2 : (cols - 2);
+          for (let k = 0; k < fill; k++) { sizes.push(even ? 's-n' : 's-t'); i++; }
+        } else {                          // resto: tiles normais (encaixe apertado, sem buraco)
+          while (i < count) { sizes.push('s-n'); i++; }
+        }
+        style++;
+      }
+      return sizes;
+    }
+
+    function renderGallery(filter = "all") {
+      currentFilter = filter;
+      const cols = getCols();
+      const data = galleryData.filter(d => filter === "all" || d.cat === filter);
+      visible = data;
+      const sizes = buildSizes(data.length, cols);
+      galleryEl.innerHTML = "";
+      data.forEach((d, idx) => {
+        const item = document.createElement('button');
+        item.className = 'shot reveal ' + (sizes[idx] || 's-n');
+        item.style.transitionDelay = (idx % 6) * 0.05 + 's';
+        item.innerHTML =
+          '<img src="' + d.src + '" alt="' + d.title + '" loading="lazy">' +
+          '<span class="plus"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></span>' +
+          '<span class="ov"><span class="text-xs uppercase tracking-widest" style="color:var(--gold)">' + catLabel[d.cat] + '</span><span class="font-display text-lg mt-1">' + d.title + '</span></span>';
+        item.addEventListener('click', () => openLightbox(idx));
+        galleryEl.appendChild(item);
+        revealObs.observe(item);
+      });
+    }
+
+    /* lightbox */
+    const lb = document.getElementById('lightbox'), lbImg = document.getElementById('lbImg'), lbCap = document.getElementById('lbCaption');
+    let lbIndex = 0;
+    function openLightbox(i) { lbIndex = (i % visible.length + visible.length) % visible.length; showLb(); lb.classList.add('open'); document.body.style.overflow = 'hidden'; }
+    function showLb() { const d = visible[lbIndex]; lbImg.src = d.src; lbImg.alt = d.title; lbCap.textContent = d.title + " · " + catLabel[d.cat]; }
+    function lbNav(dir) { lbIndex = (lbIndex + dir + visible.length) % visible.length; showLb(); }
+    function closeLb() { lb.classList.remove('open'); document.body.style.overflow = ''; }
+    document.getElementById('lbClose').onclick = closeLb;
+    document.getElementById('lbNext').onclick = () => lbNav(1);
+    document.getElementById('lbPrev').onclick = () => lbNav(-1);
+    lb.addEventListener('click', e => { if (e.target === lb) closeLb(); });
+    document.addEventListener('keydown', e => { if (!lb.classList.contains('open')) return; if (e.key === 'Escape') closeLb(); if (e.key === 'ArrowRight') lbNav(1); if (e.key === 'ArrowLeft') lbNav(-1); });
+
+    /* filters */
+    document.getElementById('filters').addEventListener('click', e => {
+      const b = e.target.closest('.filter-pill'); if (!b) return;
+      document.querySelectorAll('.filter-pill').forEach(x => x.classList.remove('active'));
+      b.classList.add('active');
+      renderGallery(b.dataset.filter);
+    });
+    renderGallery('all');
+
+    /* re-layout do mosaico (sempre sem buracos) ao cruzar os breakpoints */
+    let _lastCols = getCols();
+    window.addEventListener('resize', () => {
+      clearTimeout(window._gRt);
+      window._gRt = setTimeout(() => {
+        const c = getCols();
+        if (c !== _lastCols) { _lastCols = c; renderGallery(currentFilter); }
+      }, 150);
+    });
+
+    /* ============ Aplicar reveal aos elementos estáticos ============ */
+    document.querySelectorAll('.reveal').forEach(el => revealObs.observe(el));
+
+    /* ============ Navbar + top btn ============ */
+    const nav = document.getElementById('nav'), topBtn = document.getElementById('topBtn');
+    window.addEventListener('scroll', () => {
+      const y = window.scrollY;
+      nav.classList.toggle('scrolled', y > 30);
+      topBtn.classList.toggle('show', y > 600);
+    });
+    topBtn.onclick = () => window.scrollTo({ top: 0, behavior: 'smooth' });
+
+    /* ============ Mobile menu ============ */
+    const mm = document.getElementById('mobileMenu'), mp = document.getElementById('mobilePanel');
+    document.getElementById('burger').onclick = () => { mm.classList.remove('hidden'); requestAnimationFrame(() => mp.classList.remove('translate-x-full')); };
+    mm.querySelectorAll('[data-close]').forEach(el => el.addEventListener('click', () => { mp.classList.add('translate-x-full'); setTimeout(() => mm.classList.add('hidden'), 400); }));
+
+    /* ============ Contato via CTAs diretos (WhatsApp + Instagram) ============ */
+
+    /* ============ Cursor spotlight (hero) ============ */
+    const heroSec = document.getElementById('inicio'), heroSpot = document.getElementById('heroSpot');
+    heroSec.addEventListener('mousemove', e => {
+      const r = heroSec.getBoundingClientRect();
+      heroSpot.style.background = 'radial-gradient(550px circle at ' + (e.clientX - r.left) + 'px ' + (e.clientY - r.top) + 'px, rgba(255,255,255,.22), transparent 72%)';
+    });
+    heroSec.addEventListener('mouseleave', () => { heroSpot.style.background = 'transparent'; });
+  </script>
+</body>
+
+</html>
